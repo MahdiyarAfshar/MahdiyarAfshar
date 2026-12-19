@@ -7,7 +7,7 @@
 <a href="mailto:mahdiyarafshar93@gmail.com">
   <img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
-<a href="https://github.com/MahdiyarAfshar">
+<a href="t.me/fulcrum_com">
   <img src="https://img.shields.io/badge/TELEGRAM-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
 </a>
 <a href="https://discord.com">
@@ -97,7 +97,7 @@ Experienced with **NumPy**, **Pandas**, **Matplotlib**, **Scikit-Learn** , and *
   <kbd>Rich CLI</kbd>
   <kbd>Data Analysis</kbd>
   <kbd>Machine Learning</kbd>
-  <kbd>Game Dev (Pygame)</kbd>
+  <kbd>Game Dev (Pygame & arckade)</kbd>
   <kbd>Relational Databases</kbd>
-  <kbd>Learning HTML & CSS</kbd>
+  <kbd>HTML & CSS</kbd>
 </div>
