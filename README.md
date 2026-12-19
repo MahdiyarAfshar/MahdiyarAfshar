@@ -4,7 +4,7 @@
 
 <br/>
 
-<a href="mailto:mahdiyarafshar931@gmail.com">
+<a href="mailto:mahdiyarafshar93@gmail.com">
   <img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 <a href="https://github.com/MahdiyarAfshar">
@@ -30,7 +30,7 @@
 
 Computer Engineering undergraduate building practical software tools, data analysis workflows, and interactive applications in **Python**.
 
-Experienced with **NumPy**, **Pandas**, **Matplotlib**, **Scikit-Learn**, **Pygame**, and **Rich** on **Windows**, and currently expanding into frontend fundamentals with **HTML** and **CSS**.
+Experienced with **NumPy**, **Pandas**, **Matplotlib**, **Scikit-Learn** , and **Rich** on **Windows**, with foundational **HTML** and **CSS** practice and currently learning **Django** for backend web development.
 
 ---
 
