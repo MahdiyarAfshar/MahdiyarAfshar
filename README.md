@@ -97,7 +97,7 @@ Experienced with **NumPy**, **Pandas**, **Matplotlib**, **Scikit-Learn** , and *
   <kbd>Rich CLI</kbd>
   <kbd>Data Analysis</kbd>
   <kbd>Machine Learning</kbd>
-  <kbd>Game Dev (Pygame & arckade)</kbd>
+  <kbd>Game Dev (Pygame & Arcade)</kbd>
   <kbd>Relational Databases</kbd>
   <kbd>HTML & CSS</kbd>
 </div>
